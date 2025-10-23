@@ -1,0 +1,46 @@
+.form {
+  display: flex;
+}
+
+.bank {
+  width: 90vw;
+  height: 35px;
+  border: 1px solid black;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+.odds {
+  width: 90vw;
+  height: 35px;
+  border: 1px solid black;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+.evens {
+  width: 90vw;
+  height: 35px;
+  border: 1px solid black;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding-left: 15px;
+  padding-right: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
