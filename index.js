@@ -83,12 +83,12 @@ function render() {
   }
 
   const $bank = $app.querySelector(".bank");
-  $bank.textContent = bank.join("    ");
+  $bank.textContent = bank.join(" ");
 
   const $odds = $app.querySelector(".odds");
-  $odds.textContent = odds.join("  ");
+  $odds.textContent = odds.join(" ");
 
   const $evens = $app.querySelector(".evens");
-  $evens.textContent = evens.join("  ");
+  $evens.textContent = evens.join(" ");
 }
 render();
